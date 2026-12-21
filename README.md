@@ -28,4 +28,4 @@ The note chart is generated from the song with beat tracking (librosa) and then 
 
 No libraries, no build step, no tracking. Plain HTML, Canvas 2D and Web Audio.
 
-**Gameplay video:** https://chkim9955.github.io/bloom-signal/media/gameplay.mp4 (autoplay run in Bloom mode, recorded from the game itself)
+**Gameplay video:** https://chkim9955.github.io/bloom-signal/media/gameplay.mp4 (full autoplay run in Bloom mode, recorded from the game itself) · 30-second trailer: https://chkim9955.github.io/bloom-signal/media/trailer.mp4
