@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Bloom Signal — grow a garden with the beat</title>
+<meta name="description" content="A one-song rhythm game. Catch the signals on the beat and every hit grows a flower. Finish the song with a garden that is yours alone.">
+<meta property="og:title" content="Bloom Signal">
+<meta property="og:description" content="Catch the beat, grow a garden. A browser rhythm game.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg transform='translate(32 32)'%3E%3Cg fill='%23ff5fa2'%3E%3Cellipse rx='9' ry='20' transform='rotate(0) translate(0 -12)'/%3E%3Cellipse rx='9' ry='20' transform='rotate(72) translate(0 -12)'/%3E%3Cellipse rx='9' ry='20' transform='rotate(144) translate(0 -12)'/%3E%3Cellipse rx='9' ry='20' transform='rotate(216) translate(0 -12)'/%3E%3Cellipse rx='9' ry='20' transform='rotate(288) translate(0 -12)'/%3E%3C/g%3E%3Ccircle r='8' fill='%23ffd166'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; height: 100%; background: #07060f; overflow: hidden; touch-action: none; }
+  body { font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; color: #f4ecff; user-select: none; -webkit-user-select: none; }
+  canvas { display: block; width: 100vw; height: 100vh; }
+  #loading { position: fixed; inset: 0; display: grid; place-items: center; font-size: 18px; letter-spacing: .2em; color: #b9a8e6; }
+</style>
+</head>
+<body>
+<div id="loading">LOADING…</div>
+<canvas id="game" aria-label="Bloom Signal game canvas"></canvas>
+<script src="chart.js"></script>
+<script src="audio/song-data.js"></script>
+<script src="sfx/sfx-data.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
